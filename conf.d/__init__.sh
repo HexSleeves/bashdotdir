@@ -6,7 +6,7 @@ export PAGER="${PAGER:-less}"
 
 shopt -s checkwinsize
 
-_projects=${XDG_PROJECTS_DIR:-$HOME/Projects}
+_projects=${XDG_PROJECTS_DIR:-$HOME/devroot/projects}
 if [ -z "${CDPATH:-}" ] && [ -d "$_projects" ]; then
   CDPATH=".:$_projects"
 fi

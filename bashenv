@@ -104,7 +104,7 @@ do
 done
 unset _hm_sess
 
-export XDG_PROJECTS_DIR="${XDG_PROJECTS_DIR:-$HOME/Projects}"
+export XDG_PROJECTS_DIR="${XDG_PROJECTS_DIR:-$HOME/devroot/projects}"
 
 # With XDG_CACHE_HOME set, bun puts globals under it; path.sh adds the bin.
 export BUN_INSTALL="${BUN_INSTALL:-$XDG_CACHE_HOME/.bun}"
